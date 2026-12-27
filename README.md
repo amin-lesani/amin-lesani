@@ -10,7 +10,7 @@ I combine a background in computer science, e-commerce and digital business with
 | Area | Technologies and methods |
 | --- | --- |
 | Data & business intelligence | Python · Power BI · Statistical analysis · Data visualization |
-| Web development | HTML5 · CSS · JavaScript · jQuery |
+| Web development | HTML5 · CSS · JavaScript · jQuery · WordPress · Elementor |
 | Digital analytics & design | Google Analytics · Google Tag Manager · SEO · Figma |
 | Current learning | Applied Python · Machine learning · Reproducible data analysis |
 
@@ -18,13 +18,14 @@ I combine a background in computer science, e-commerce and digital business with
 
 [**Explore my project portfolio →**](https://github.com/amin-lesani/business-analytics-portfolio)
 
+- **[Atishahr corporate website redesign](https://github.com/amin-lesani/business-analytics-portfolio/tree/main/projects/atishahr-website):** Professional WordPress and Elementor project covering responsive design, content management, and SEO. [Public website](https://atishahr.com/).
 - **[European market analysis](https://github.com/amin-lesani/business-analytics-portfolio/tree/main/projects/european-market-analysis):** Eurostat and Power BI for evidence-based market selection.
 - **[Statistical modeling](https://github.com/amin-lesani/business-analytics-portfolio/tree/main/projects/statistical-modeling):** Regression, Bayesian analysis and uncertainty in business decisions.
 - **[Human–computer interaction](https://github.com/amin-lesani/business-analytics-portfolio/tree/main/projects/prisma-shelf-guide):** A mobile shopping guide concept and usability evaluation in Figma.
 - **[Computer vision](https://github.com/amin-lesani/business-analytics-portfolio/tree/main/projects/digital-image-processing):** Image compression and segmentation coursework.
 - **[Machine learning research](https://github.com/amin-lesani/business-analytics-portfolio/tree/main/projects/telecom-churn-literature-review):** Critical literature review of telecom customer churn prediction.
 
-These are selected academic and technical experiences. I am developing additional independent, reproducible projects for my portfolio.
+These are selected professional, academic, and technical experiences. I am developing additional independent, reproducible projects for my portfolio.
 
 ## Education
 
